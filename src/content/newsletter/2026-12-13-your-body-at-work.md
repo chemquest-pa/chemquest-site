@@ -1,10 +1,10 @@
 ---
-title: "Newsletter for December 13, 2026"
+title: "Your Body at Work"
 date: 2026-12-13
 author: "Lucas Zhao"
 summary: "Have you ever raced across the playground and felt your heart pounding in your chest? Or pulled your hand away from something hot before you even knew what happened? Your body does a lot of work that you never have to think about. Today, we’ll look at how your heart keeps up when you exercise, how your brain sends messages to the rest of your body, how reflexes are so fast, and the tiny living things that help you digest your food."
 # topic: body, life, earth, space, chemistry, tech, ideas, or news (see EDITING.md)
-topic: other
+topic: body
 beehiiv: https://chemquests-newsletter.beehiiv.com/p/chemquest-official-newsletter-94cc
 ---
 
@@ -34,7 +34,7 @@ Your brain is like your body’s control center. It weighs about 3 pounds, and i
 
 **Nerves:** Nerves branch out from the spinal cord to every part of your body. Some carry messages to your brain, like “this blanket feels soft.” The fastest signals can travel about 268 miles per hour.
 
-![TODO: describe this picture](../../assets/newsletter/2026-12-13-newsletter-2026-12-13/01.png)
+![Labeled diagram of a child's nervous system showing the brain, spinal cord, nerves, and five senses](../../assets/newsletter/2026-12-13-your-body-at-work/01.png)
 
 ## What Is a Reflex?
 
@@ -56,7 +56,7 @@ Your intestines are home to trillions of tiny living things called microbes, and
 
 **Feeding Your Bacteria:** Good bacteria like to eat fiber, which is found in fruits, vegetables, beans, and whole grains. Some foods, like yogurt, even contain live bacteria that add more helpers to your gut.
 
-![TODO: describe this picture](../../assets/newsletter/2026-12-13-newsletter-2026-12-13/02.png)
+![Drawing of a person's digestive organs with a bubble showing many kinds of gut microbes](../../assets/newsletter/2026-12-13-your-body-at-work/02.png)
 
 ## Myth Buster: Do We Only Use 10% of Our Brains?
 
