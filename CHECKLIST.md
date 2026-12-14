@@ -72,6 +72,8 @@ Changes to the original site that the presidents should OK (like the new sponsor
 - [x] **Final address (Dec 13, 2026):** the site is at https://chemquestpa.org. `site:` in `astro.config.mjs` is set to it, and `functions/_middleware.js` forwards chemquest.pages.dev and www.chemquestpa.org there.
 - [x] **Custom domain:** chemquestpa.org bought in Cloudflare and connected to the "chemquest" Pages project (Dec 2026).
 - [ ] **Renew chemquestpa.org every year** (about $10–11, Cloudflare auto-renews). Keep the card in Cloudflare billing current, or the domain lapses.
+- [x] **Domain switch done (Dec 13, 2026):** website, beehiiv site footer, beehiiv opt-in link, newsletter template doc, Technology Chair Bootcamp doc, and the Sunday tidy task all use chemquestpa.org.
+- [ ] **Update by hand (needs your logins):** Instagram bio, Facebook page, LinkedIn page, Discord server (welcome/about channel), GitHub repo "Website" field (github.com/chemquest-pa/chemquest-site → About ⚙), Google Search Console (add chemquestpa.org, then Change of Address from chemquest.pages.dev), any flyers or Linktree.
 - [ ] **Old WordPress redirect:** in chemquest.woob.site → Tools → Redirection, change the targets from chemquest.pages.dev to chemquestpa.org (optional: pages.dev forwards anyway).
 - [x] **Officers review the draft** at https://chemquest.pages.dev. Anyone with the link can see it, but it isn't linked from anywhere.
 - [ ] **Test on real phones** (an iPhone and an Android) and with a screen reader. The automated tests can't fully cover these.
