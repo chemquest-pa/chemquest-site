@@ -10,7 +10,7 @@ beehiiv: https://chemquests-newsletter.beehiiv.com/p/chemquest-official-newslett
 
 Have you ever raced across the playground and felt your heart pounding in your chest? Or pulled your hand away from something hot before you even knew what happened? Your body does a lot of work that you never have to think about. Today, we’ll look at how your heart keeps up when you exercise, how your brain sends messages to the rest of your body, how reflexes are so fast, and the tiny living things that help you digest your food.
 
-Read this issue and every past one on our website: [chemquest.pages.dev/newsletter](https://chemquest.pages.dev/newsletter/)
+Read this issue and every past one on our website: [chemquestpa.org/newsletter](https://chemquestpa.org/newsletter/)
 
 _“Take care of your body. It’s the only place you have to live.“ - Jim Rohn_
 

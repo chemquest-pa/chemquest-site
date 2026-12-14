@@ -1,5 +1,5 @@
 # Publishes the website whenever someone saves a change to the main branch on GitHub.
-# It builds the site and uploads it to the Cloudflare Pages project "chemquest" (chemquest.pages.dev).
+# It builds the site and uploads it to the Cloudflare Pages project "chemquest" (chemquestpa.org, also chemquest.pages.dev).
 #
 # One-time setup, in the GitHub repository: Settings > Secrets and variables > Actions > New repository secret
 #   CLOUDFLARE_API_TOKEN   a Cloudflare API token with the permission "Account > Cloudflare Pages > Edit"
