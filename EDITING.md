@@ -7,7 +7,7 @@ You don't need to know how to code. Almost everything on the site comes from sho
 1. Go to **github.com/chemquest-pa/chemquest-site** (ask a Technology Chair to add you if you can't edit).
 2. Find the file you want (the sections below say where), click it, then click the **pencil** icon.
 3. Make your change and click **Commit changes**.
-4. Wait about 2 minutes. The site at chemquest.pages.dev updates by itself.
+4. Wait about 2 minutes. The site at chemquestpa.org updates by itself.
 
 Made a mistake? Open the file, click **History**, and you can see and undo any change. Nothing you do here is permanent.
 

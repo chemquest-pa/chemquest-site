@@ -19,7 +19,7 @@ Changes to the original site that the presidents should OK (like the new sponsor
 
 ## Newsletter section
 
-- [ ] **When the domain changes:** in beehiiv, Settings → Emails → "Opt in redirect URL" points to chemquest.pages.dev/newsletter/. Change it to the new domain.
+- [ ] **When the domain changes:** in beehiiv, Settings → Emails → "Opt in redirect URL" points to chemquest.pages.dev/newsletter/. Change it to https://chemquestpa.org/newsletter/ (the old one still forwards, so this is tidy-up).
 
 - [ ] **beehiiv's own sign-up page** (the purple "Join the ChemQuest Community!" page): in beehiiv's website builder, add a line under the heading saying what subscribers get (one email every other Sunday with a science topic and ChemQuest news, free, unsubscribe anytime), and use the full-size logo.
 
@@ -69,8 +69,10 @@ Changes to the original site that the presidents should OK (like the new sponsor
 
 ## Before launch
 
-- [ ] **Final address.** The draft is at https://chemquest.pages.dev (Cloudflare Pages project "chemquest", in your Cloudflare account). When you move to a real domain (for example, pointing chemquest.woob.site at it in Cloudflare), change `site:` in `astro.config.mjs` to match and upload again.
-- [ ] **Custom domain.** Some networks and school-managed laptops refuse to look up `pages.dev` addresses ("server IP address could not be found"), because scammers misuse them. The site itself is fine. A real domain (for example chemquestpa.org, about $10–15 a year) avoids this and is needed for launch anyway. Connect it in Cloudflare under Workers & Pages → chemquest → Custom domains.
+- [x] **Final address (Dec 13, 2026):** the site is at https://chemquestpa.org. `site:` in `astro.config.mjs` is set to it, and `functions/_middleware.js` forwards chemquest.pages.dev and www.chemquestpa.org there.
+- [x] **Custom domain:** chemquestpa.org bought in Cloudflare and connected to the "chemquest" Pages project (Dec 2026).
+- [ ] **Renew chemquestpa.org every year** (about $10–11, Cloudflare auto-renews). Keep the card in Cloudflare billing current, or the domain lapses.
+- [ ] **Old WordPress redirect:** in chemquest.woob.site → Tools → Redirection, change the targets from chemquest.pages.dev to chemquestpa.org (optional: pages.dev forwards anyway).
 - [x] **Officers review the draft** at https://chemquest.pages.dev. Anyone with the link can see it, but it isn't linked from anywhere.
 - [ ] **Test on real phones** (an iPhone and an Android) and with a screen reader. The automated tests can't fully cover these.
 

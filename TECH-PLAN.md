@@ -49,10 +49,7 @@ How to edit: [EDITING.md](EDITING.md).
 
 Some school and home networks block `pages.dev` addresses, Google's nonprofit programs need a real domain, and it looks more trustworthy on flyers.
 
-1. An adult with the club's card buys the domain at **Cloudflare Registrar**, in the same Cloudflare account as the site (Domain Registration → Register Domains). `chemquestpa.org` appeared available on Nov 14; `chemquest.org` is taken. A `.org` costs about $8.50 a year at cost. Turn on auto-renew.
-2. Workers & Pages → chemquest → Custom domains → add `chemquestpa.org` and `www.chemquestpa.org`.
-3. In the project, change `site:` in `astro.config.mjs` to `https://chemquestpa.org` and publish.
-4. Rules → Bulk Redirects: send `chemquest.pages.dev` to `https://chemquestpa.org` (301, tick all four options), so old links keep working.
+**Done (December 13, 2026):** the club owns `chemquestpa.org` (Cloudflare Registrar, same account, auto-renew on). It's attached to the "chemquest" Pages project with `www.chemquestpa.org`, `site:` in `astro.config.mjs` points to it, and `functions/_middleware.js` sends chemquest.pages.dev and www to the same page on chemquestpa.org. Preview copies (abc123.chemquest.pages.dev) aren't redirected.
 
 **Free email at the domain:** Cloudflare Email Routing (free) can forward `hello@chemquestpa.org` to the club Gmail. Replies still come from the Gmail address unless you later get Google Workspace for Nonprofits (section 7).
 
@@ -81,7 +78,7 @@ The site already has a sitemap (`/sitemap-index.xml`), a `robots.txt`, and canon
 
 **The old WordPress site (chemquest.woob.site).** It's hosted by Woobsites (a small web company, on Hostinger), and ChemQuest doesn't own the `woob.site` domain, which renews May 11, 2027.
 1. **Done (November 14, 2026):** every old page now sends visitors to its match on the new site with a permanent (301) redirect, made with the free **Redirection** plugin (WordPress → Tools → Redirection). The "Experimental :)" page and the sample "Hello world" post redirect to the new homepage. Logging is off, so no visitor data is stored.
-2. **When the club gets its own domain:** in Tools → Redirection, change each target from chemquest.pages.dev to the new domain (or leave them: chemquest.pages.dev will forward to the domain anyway). Then in Google Search Console (verified for both sites), use **Change of Address**.
+2. **When the club gets its own domain:** in Tools → Redirection, change each target from chemquest.pages.dev to chemquestpa.org (or leave them: chemquest.pages.dev will forward to the domain anyway). Then in Google Search Console (verified for both sites), use **Change of Address**.
 3. Make sure a current officer has an Administrator login with the club email, not only a graduate's personal account. Don't delete the WordPress site or the plugin, or the redirects stop.
 4. Keep the old site and its redirects up for at least a year, then delete it.
 5. Free alternative to buying a domain: ask Woobsites to point `chemquest.woob.site` at Cloudflare (a CNAME to `chemquest.pages.dev`, after adding it under Custom domains). It's free, but the address still depends on someone else's domain.

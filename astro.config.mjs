@@ -2,8 +2,8 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  // The site's address, used for link previews and the sitemap. Change it when the site moves to its final domain.
-  site: 'https://chemquest.pages.dev',
+  // The site's address, used for link previews and the sitemap. The club's own domain (bought Dec 2026, in Cloudflare).
+  site: 'https://chemquestpa.org',
   devToolbar: { enabled: false },
   // Pictures in Markdown (newsletter issues) get several sizes, so phones download small copies.
   image: { layout: 'constrained' },
