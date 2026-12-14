@@ -19,7 +19,7 @@ Changes to the original site that the presidents should OK (like the new sponsor
 
 ## Newsletter section
 
-- [ ] **When the domain changes:** in beehiiv, Settings → Emails → "Opt in redirect URL" points to chemquest.pages.dev/newsletter/. Change it to https://chemquestpa.org/newsletter/ (the old one still forwards, so this is tidy-up).
+- [x] **beehiiv opt-in redirect** points to https://chemquestpa.org/newsletter/ (Dec 2026).
 
 - [ ] **beehiiv's own sign-up page** (the purple "Join the ChemQuest Community!" page): in beehiiv's website builder, add a line under the heading saying what subscribers get (one email every other Sunday with a science topic and ChemQuest news, free, unsubscribe anytime), and use the full-size logo.
 
@@ -74,7 +74,7 @@ Changes to the original site that the presidents should OK (like the new sponsor
 - [ ] **Renew chemquestpa.org every year** (about $10–11, Cloudflare auto-renews). Keep the card in Cloudflare billing current, or the domain lapses.
 - [x] **Domain switch done (Dec 13, 2026):** website, beehiiv site footer, beehiiv opt-in link, newsletter template doc, Technology Chair Bootcamp doc, and the Sunday tidy task all use chemquestpa.org.
 - [x] **Also switched (Dec 13, 2026):** GitHub repo About/website, Discord #resources and #technology-management embeds (via Discohook; drafts in C:\Users\lucas\ChemQuest\discord-resources), Google Search Console (chemquestpa.org verified, sitemap submitted).
-- [ ] **Still by hand:** Instagram bio link, Facebook page, LinkedIn page, flyers/Linktree.
+- [ ] **Still by hand:** Facebook page, LinkedIn page, flyers/Linktree.
 - [ ] **Old WordPress redirect:** in chemquest.woob.site → Tools → Redirection, change the targets from chemquest.pages.dev to chemquestpa.org (optional: pages.dev forwards anyway).
 - [x] **Officers review the draft** at https://chemquest.pages.dev. Anyone with the link can see it, but it isn't linked from anywhere.
 - [ ] **Test on real phones** (an iPhone and an Android) and with a screen reader. The automated tests can't fully cover these.
